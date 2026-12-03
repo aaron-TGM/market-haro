@@ -23382,6 +23382,7 @@
 {"avg_sales_price":26.67,"card_id":"100065637","market_price":28.33,"obs_date":"2026-09-21","printing":"Holofoil","sales_volume":6,"source":"history"}
 {"avg_sales_price":20.44,"card_id":"100065639","market_price":20.57,"obs_date":"2026-09-21","printing":"Holofoil","sales_volume":9,"source":"history"}
 {"avg_sales_price":15.0,"card_id":"100065658","market_price":15.0,"obs_date":"2026-09-21","printing":"Holofoil","sales_volume":2,"source":"history"}
+{"avg_sales_price":158.12,"card_id":"100293859","market_price":158.12,"obs_date":"2026-09-21","printing":"Holofoil","sales_volume":2,"source":"history"}
 {"avg_sales_price":36.93,"card_id":"1029695","market_price":35.27,"obs_date":"2026-09-21","printing":"Holofoil","sales_volume":17,"source":"history"}
 {"avg_sales_price":171.65,"card_id":"1029703","market_price":168.1,"obs_date":"2026-09-21","printing":"Normal","sales_volume":6,"source":"history"}
 {"avg_sales_price":14.25,"card_id":"1029739","market_price":13.67,"obs_date":"2026-09-21","printing":"Holofoil","sales_volume":22,"source":"history"}
@@ -30597,6 +30598,8 @@
 {"card_id":"100068867","change_24h":-2.03,"change_30d":0.0,"change_7d":0.0,"low_price":3.45,"lowest_with_shipping":3.45,"market_price":3.84,"obs_date":"2026-09-28","printing":"Holofoil","source":"snapshot","total_listings":15}
 {"card_id":"100068875","change_24h":-7.08,"change_30d":0.0,"change_7d":0.0,"low_price":3.4,"lowest_with_shipping":3.4,"market_price":4.33,"obs_date":"2026-09-28","printing":"Holofoil","source":"snapshot","total_listings":20}
 {"card_id":"100068903","change_24h":-3.7,"change_30d":0.0,"change_7d":0.0,"low_price":3.35,"lowest_with_shipping":3.35,"market_price":3.9,"obs_date":"2026-09-28","printing":"Holofoil","source":"snapshot","total_listings":21}
+{"avg_sales_price":397.99,"card_id":"100293842","market_price":397.99,"obs_date":"2026-09-28","printing":"Holofoil","sales_volume":1,"source":"history"}
+{"card_id":"100293859","market_price":158.12,"obs_date":"2026-09-28","printing":"Holofoil","sales_volume":0,"source":"history"}
 {"card_id":"1029694","change_24h":0.0,"change_30d":1.29,"change_7d":1.29,"low_price":1.25,"lowest_with_shipping":1.29,"market_price":1.57,"median_price":1.98,"obs_date":"2026-09-28","printing":"Normal","source":"snapshot","total_listings":93}
 {"avg_sales_price":36.25,"card_id":"1029695","change_24h":2.01,"change_30d":14.85,"change_7d":3.71,"low_price":35.0,"lowest_with_shipping":35.0,"market_price":36.58,"median_price":39.99,"obs_date":"2026-09-28","printing":"Holofoil","sales_volume":8,"source":"snapshot","total_listings":33}
 {"card_id":"1029696","change_24h":0.52,"change_30d":-20.41,"change_7d":-10.55,"low_price":1.5,"lowest_with_shipping":1.5,"market_price":1.95,"median_price":4.03,"obs_date":"2026-09-28","printing":"Holofoil","source":"snapshot","total_listings":170}
